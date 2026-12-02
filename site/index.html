@@ -473,6 +473,17 @@
         @media(max-width:768px) { .process-grid { grid-template-columns: 1fr 1fr; } }
         @media(max-width:480px) { .process-grid { grid-template-columns: 1fr; } }
 
+        /* Seasonal availability notice */
+        .season-notice { background: var(--bg-charcoal); border-top: 1px solid rgba(196,149,106,.18); border-bottom: 1px solid rgba(196,149,106,.18); padding: clamp(2rem,4vw,3rem) 0; }
+        .season-notice__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: clamp(1.5rem,3vw,3rem); }
+        .season-notice__item { border-left: 2px solid var(--copper); padding-left: 1.25rem; }
+        .season-notice__title { font-family: var(--serif); font-size: clamp(1.35rem,2.2vw,1.75rem); font-weight: 300; color: #fff; margin-bottom: .5rem; }
+        .season-notice__title em { font-style: italic; color: var(--copper); }
+        .season-notice__text { font-size: .92rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 1rem; }
+        .season-notice__link { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--copper); border-bottom: 1px solid rgba(196,149,106,.4); padding-bottom: 2px; }
+        .season-notice__link:hover { color: #fff; border-color: #fff; }
+        .season-notice--single .season-notice__grid { grid-template-columns: 1fr; max-width: 760px; }
+
         /* CHRISTMAS */
         .christmas { position: relative; min-height: 70vh; display: flex; align-items: center; overflow: hidden; }
         .christmas__bg { position: absolute; inset: 0; }
@@ -629,6 +640,9 @@
         </div>
     </div>
 </div>
+
+<!-- SEASON NOTICE -->
+<section class="season-notice" aria-label="Seasonal availability"><div class="container reveal"><div class="season-notice__grid"><div class="season-notice__item"><h2 class="season-notice__title">Holiday Lighting: <em>sold out for 2026</em></h2><p class="season-notice__text">Our holiday lighting services are officially sold out for the season. Thank you to our customers, it was a pleasure serving you in 2026. We are now accepting advance bookings for the 2027 season.</p><a href="/contact-us/" class="season-notice__link">Book 2027 holiday lighting</a></div><div class="season-notice__item"><h2 class="season-notice__title">Spring Property Services &amp; <em>Paver Restoration</em></h2><p class="season-notice__text">Bookings are now open for the 2027 season for spring cleaning and paver restoration projects. Please book early, as we sold out before May last year. Let us take care of your annual property care. Inquire today about our automated property services.</p><a href="/contact-us/" class="season-notice__link">Inquire about spring 2027</a></div></div></div></section>
 
 <!-- RESIDENTIAL -->
 <section class="section--dark" id="residential">
@@ -788,7 +802,7 @@
             <div class="christmas__feature">Secure off-season storage included</div>
         </div>
         <div class="reveal reveal-d2" style="margin-top:2rem;">
-            <a href="/christmas-lighting" class="btn btn--primary"> learn more about Holiday Lighting</a>
+            <a href="/christmas-lighting" class="btn btn--primary">Learn more about Holiday Lighting</a>
         </div>
     </div>
 </section>
